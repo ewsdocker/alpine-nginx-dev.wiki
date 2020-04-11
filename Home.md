@@ -1,4 +1,4 @@
-### ewsdocker/alpine-nginx-dev:3.8.0
+### ewsdocker/alpine-nginx-dev:3.10.0
 A NGINX HHTP Web server image based on [ewsdocker/alpine-nginx](https://github.com/ewsdocker/alpine-nginx).  
 ____  
 **About pkgcache**  
@@ -39,20 +39,26 @@ ____
     <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>latest</th>
-      <th>3.8.0</th>
-      <th>3.8.1</th>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
       <th>1.15.6</th>
     </tr>
     <tr>
-      <th>3.8.0</th>
-      <th>3.8.0</th>
-      <th>3.8.1</th>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
+      <th>3.10.1</th>
       <th>1.15.6</th>
     </tr>
     <tr><th colspan=5>&nbsp;</th></tr>
     <tr>
-      <th>edge</th>
       <th>3.8.1</th>
+      <th>3.8.1</th>
+      <th>3.8.1</th>
+      <th>1.15.6</th>
+    </tr>
+    <tr>
+      <th>3.8.0</th>
+      <th>3.8.0</th>
       <th>3.8.1</th>
       <th>1.15.6</th>
     </tr>

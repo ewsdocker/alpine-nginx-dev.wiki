@@ -15,9 +15,9 @@ The <i>default</i> values will install all directories and contents in the docke
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/alpine-nginx-dev-3.8.0:/root \
+               -v ${HOME}/.config/docker/alpine-nginx-dev-3.10.0:/root \
                --name=alpine-nginx-dev \
-           ewsdocker/alpine-nginx-dev:3.8.0 lms-setup-alpine  
+           ewsdocker/alpine-nginx-dev:3.10.0 lms-setup-alpine  
 
 ____  
 
@@ -46,7 +46,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <td>/root</td>
-   <td>~/.config/docker/alpine-nginx-dev-3.8.0
+   <td>~/.config/docker/alpine-nginx-dev-3.10.0
   </tr>
  </tbody>
 </table>
@@ -69,7 +69,7 @@ The following table shows the setting of container value(s):
 
   <tr>
    <td>LMSBUILD_VERSION</td>
-   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/alpine-nginx-dev:3.8.0 ewsdocker/alpine-nginx-dev:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
+   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/alpine-nginx-dev:3.10.0 ewsdocker/alpine-nginx-dev:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
   </tr>
 
  </tbody>
@@ -94,14 +94,14 @@ The following _docker run_ command creates and starts a client container. It is 
     docker run -d \
            --restart unless-stopped \
            -v ${HOME}/Development:/usr/share/nginx/html \
-           -v ${HOME}/.config/docker/alpine-nginx-dev-3.8.0/workspace:/workspace \
+           -v ${HOME}/.config/docker/alpine-nginx-dev-3.10.0/workspace:/workspace \
            --name=alpine-nginx-dev \
-       ewsdocker/alpine-nginx-dev:3.8.0  
+       ewsdocker/alpine-nginx-dev:3.10.0  
 
 
 To create and run the container, the following should work from the command-line:
 
-    ~/.local/bin/alpine-nginx-dev-3.8.0  
+    ~/.local/bin/alpine-nginx-dev-3.10.0  
 
 ____  
   
@@ -109,7 +109,7 @@ ____
 
 The interactive shell may be exited by entering **exit** at the _bash_ prompt, or running the following command from the docker host running the container  
 
-    docker stop alpine-nginx-dev-3.8.0   
+    docker stop alpine-nginx-dev-3.10.0   
 
 The following messages will be output:  
 
